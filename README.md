@@ -17,6 +17,8 @@ Documentation:
 - Entity Relationship Diagram (ERD)
 - Class Diagram
 - Activity Diagram
+- Sequence Diagram
+- Normalization
 - Database Tables & Queries
 
 Learning Journey: Learning, Growing & Building!
